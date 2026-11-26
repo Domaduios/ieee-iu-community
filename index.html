@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><title>IEEE IU · Community Applications</title><link rel="icon" href="assets/branch.jpg"><link rel="stylesheet" href="style.css"><script type="module" src="app.js"></script></head>
+<body>
+<div class="sky" aria-hidden="true"><div id="stars"></div><div class="comet"></div><div class="comet second"></div></div>
+<header class="top shell"><a class="brand" href="./" aria-label="IEEE Innovation University"><img class="branch" src="assets/branch.jpg" alt="IEEE Innovation University Student Branch"><span></span><img class="university" src="assets/university.jpg" alt="Innovation University"></a><button class="ghost" id="language" type="button"></button></header>
+<main class="shell layout">
+<section class="hero">
+<div class="badge"><i></i><span data-t="eyebrow"></span></div>
+<h1><span data-t="headline"></span><br><em data-t="accent"></em></h1>
+<p class="lead" data-t="intro"></p>
+<div class="orbit-art" aria-hidden="true" dir="ltr"><svg viewBox="0 0 420 200" fill="none"><defs><radialGradient id="halo"><stop stop-color="#9d75ff" stop-opacity=".32"/><stop offset="1" stop-color="#9d75ff" stop-opacity="0"/></radialGradient></defs><circle cx="210" cy="102" r="95" fill="url(#halo)"/><g stroke="#a489ff" stroke-opacity=".45"><ellipse cx="210" cy="102" rx="161" ry="47" transform="rotate(-19 210 102)"/><ellipse cx="210" cy="102" rx="133" ry="86" transform="rotate(14 210 102)" stroke-dasharray="3 7"/><circle cx="210" cy="102" r="59"/></g><path d="M210 59 Q215 97 253 102 Q215 107 210 145 Q205 107 167 102 Q205 97 210 59Z" fill="#e4d7ff"/><g fill="#b7a0ff"><circle cx="71" cy="145" r="5"/><circle cx="334" cy="80" r="4"/><circle cx="289" cy="170" r="3"/><circle cx="129" cy="42" r="3"/></g></svg></div>
+</section>
+<section class="panel" id="application">
+<div class="progress" id="progress"></div>
+<form id="apply">
+<section class="step"><h2 tabindex="-1" data-t="details"></h2><p data-t="detailsHint"></p>
+<div class="fields">
+<label><span data-t="name"></span><input required name="full_name" autocomplete="name" minlength="2" maxlength="100"></label>
+<label><span data-t="phone"></span><input required name="phone" dir="ltr" type="tel" autocomplete="tel" maxlength="24" placeholder="01…"></label>
+<label><span data-t="student"></span><input required name="student_id" dir="ltr" maxlength="32" autocomplete="off"></label>
+<label><span data-t="faculty"></span><input required name="faculty" maxlength="120"></label>
+</div></section>
+<section class="step" hidden><h2 tabindex="-1" data-t="experience"></h2><p data-t="experienceHint"></p>
+<div class="fields single">
+<label><span data-t="motivation"></span><textarea required name="motivation" minlength="5" maxlength="1200" rows="3"></textarea></label>
+<label><span data-t="contribution"></span><textarea required name="contribution" minlength="5" maxlength="1200" rows="3"></textarea></label>
+<fieldset><legend data-t="attended"></legend><div class="choices"><label><input type="radio" name="event" value="yes" required><span data-t="yes"></span></label><label><input type="radio" name="event" value="no"><span data-t="no"></span></label></div></fieldset>
+<label id="eventWrap" hidden><span data-t="eventDetails"></span><input name="event_details" maxlength="300" disabled></label>
+</div></section>
+<section class="step" hidden><h2 tabindex="-1" data-t="review"></h2><p data-t="reviewHint"></p><dl id="review"></dl><p class="privacy" data-t="privacy"></p></section>
+<p role="status" class="message" id="message" hidden></p>
+<div class="actions"><button type="button" class="ghost" id="back" data-t="back" hidden></button><button type="submit" class="primary" id="continue"></button></div>
+</form>
+<div id="success" hidden><div class="check">✓</div><h2 tabindex="-1" data-t="success"></h2><p data-t="successHint"></p></div>
+</section></main>
+<footer class="shell"><span dir="ltr">IEEE · INNOVATION UNIVERSITY STUDENT BRANCH</span><a href="admin.html" data-t="admin"></a></footer>
+</body></html>
