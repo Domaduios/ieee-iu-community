@@ -32,4 +32,10 @@ export const signOut = token => call(remote?'/auth/v1/logout?scope=local':'/api/
 export const list = (token,offset,limit) => call(remote?
   '/rest/v1/community_applications?select=*&order=created_at.desc,id.desc&limit='+limit+'&offset='+offset:
   '/api/applications?offset='+offset+'&limit='+limit,{token});
+export const remove = (token,id) => {
+  if(id===undefined||id===null||String(id).trim()==='') return Promise.reject(new Error('invalid'));
+  return call(remote?
+    '/rest/v1/community_applications?id=eq.'+encodeURIComponent(id):
+    '/api/applications/'+encodeURIComponent(id),{method:'DELETE',token,headers:{Prefer:'return=minimal'}});
+};
 
